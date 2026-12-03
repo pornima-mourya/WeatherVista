@@ -1,0 +1,53 @@
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .navbar h1 {
+        font-size: 24px;
+    }
+
+    .navbar ul {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    main {
+        padding: 25px 15px;
+    }
+
+    .page h2 {
+        font-size: 27px;
+    }
+
+    .page > p {
+        font-size: 16px;
+    }
+
+    .search-box {
+        flex-direction: column;
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+    .weather-card {
+        padding: 22px;
+    }
+
+    .weather-card h1 {
+        font-size: 45px;
+    }
+}
