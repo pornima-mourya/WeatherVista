@@ -1,0 +1,161 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #93c5fd);
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #1e3a8a;
+    color: white;
+}
+
+.navbar h1 {
+    font-size: 28px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #93c5fd;
+}
+
+/* Main */
+
+main {
+    flex: 1;
+    width: 100%;
+    padding: 40px 20px;
+}
+
+.page {
+    min-height: 65vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.page[hidden] {
+    display: none;
+}
+
+.page h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.page > p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Search */
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.search-box input {
+    padding: 14px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 14px 22px;
+    background: #1e3a8a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.search-box button:hover {
+    background: #2563eb;
+}
+
+#errorMessage {
+    color: #dc2626;
+    margin-top: 15px;
+}
+
+/* Weather Card */
+
+#weatherResult {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.weather-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.weather-card h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.weather-card h1 {
+    font-size: 55px;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.weather-card > p {
+    font-size: 18px;
+    text-transform: capitalize;
+}
+
+.weather-details {
+    margin-top: 20px;
+    line-height: 2;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1e3a8a;
+    color: white;
+}
